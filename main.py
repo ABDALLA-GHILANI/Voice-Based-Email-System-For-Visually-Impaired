@@ -19,7 +19,7 @@ class Jarvis:
         # إعداد المتغيرات الأساسية للكلاس
         self.email_address = None
         self.password = None
-        self.app_password = "your-password"
+        self.app_password = None
         self.root = root
         # إنشاء العناصر الرسومية في الواجهة
         self.create_widgets()
@@ -216,10 +216,9 @@ class Jarvis:
             sys.exit(0)
 
     def create_widgets(self):
-        # إعداد عناصر واجهة المستخدم
-        gif_frames = imageio.mimread(r"C:\Users\hp\Desktop\jarvis email\JarvisEmail - abdalla salah -ala fteh alrhman\UI\Jarvis_Gui.gif")
+        # إعداد عناصر واجهة إعداد عناصر ة المسالمستخدم
+        gif_frames = imageio.mimread("UI/Jarvis_Gui.gif") 
         self.gif_photos = [ImageTk.PhotoImage(Image.fromarray(frame)) for frame in gif_frames]
-
         self.canvas = tk.Canvas(self.root, width=720, height=405)
         self.canvas.pack(fill="both", expand=True)
 
