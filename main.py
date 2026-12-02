@@ -13,6 +13,7 @@ import langid #وحدة لتحديد لغة النص.
 import arabic_reshaper # مكتبة لإعادة تشكيل النصوص باللغة العربية
 import imageio # مكتبة للتعامل مع الصور المتحركة (GIF).
 from translate import Translator #Translator من translate: وحدة للترجم
+import sys
 # تعريف الكلاس Jarvis
 class Jarvis:
     def __init__(self, root):
